@@ -116,7 +116,7 @@ export default function Ellipse() {
           attrayante, lumineuse, spacieuse, enfin parfaite (!) permet de
           travailler dans des conditions plus que favorables pour des
           résultats... fantastiques ! Bref, la prépa Ellipse, c&apos;est la voie
-          royale pour intégrer (en attendant... il faut pougner !)
+          royale pour intégrer (en attendant... il faut pougner !!)
         </CardParagraph>
       </ImageCard>
       <PhotoSelector photos={classPhotos} />
